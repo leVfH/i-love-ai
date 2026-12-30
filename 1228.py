@@ -2,7 +2,7 @@ from google import genai
 from google.genai import types  # 1. 新增：匯入 types
 
 # 初始化 Client（請換成你的新 API Key）
-client = genai.Client(api_key="AIzaSyB1r58gL5Ej4poBJQQMhGczkwMur-Uc9SA")
+client = genai.Client(api_key="")
 
 # 上傳本機的文件
 uploaded_file = client.files.upload(file="D:/b11413040/info.txt")
